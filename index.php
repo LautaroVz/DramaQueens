@@ -13,9 +13,6 @@ include_once("compartida/content.php")
     <link rel="stylesheet" href="css/inicio.css"> <!--estilo solo del index-->
 </head>
 <body>
-    
-<!-- mensaje de inicio en JS -->
-<!-- <script src="msj_inicio/msj_inicio.js"></script> -->
 
 <header> <!--barra de menu-->
     <?php echo $header;?>
